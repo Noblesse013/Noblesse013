@@ -1,55 +1,63 @@
-
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Pacifico&size=18&duration=3000&pause=1000&color=0284C7&center=true&vCenter=true&width=450&lines=ml+%26+ds+apprentice+💎;open+source+girlie+💮;building+things+with+love+🩵)](https://git.io/typing-svg)
+<img src="./assets/bioluminescence.gif" width="100%" alt="Fiona — beneath the surface. Two bioluminescent cyan and pink jellyfish drifting through deep blue water with rising bubbles." />
 
-[![Portfolio](https://img.shields.io/badge/portfolio-bae6fd?style=flat-square&logoColor=0369a1)](https://mehreenmallickfiona.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/linkedin-93c5fd?style=flat-square&logoColor=0369a1)](https://linkedin.com/in/mehreen-mallick-fiona)
-[![Blog](https://img.shields.io/badge/hashnode-7dd3fc?style=flat-square&logoColor=0369a1)](https://hashnode.com/@Noblesse013)
-![Views](https://komarev.com/ghpvc/?username=Noblesse013&style=flat-square&color=7dd3fc&label=visitors)
+<br/>
+
+**Machine Learning Engineer @ North Axis · Researcher @ VLVision Lab**
+
+[portfolio](https://noblesse013.github.io/) &nbsp;·&nbsp; [linkedin](https://linkedin.com/in/mehreen-mallick-fiona) &nbsp;·&nbsp; [writing](https://hashnode.com/@Noblesse013)
 
 </div>
 
----
+### 🫧 a little about me
 
-cse student @ **brac university** · ml, data science & full-stack dev · contributing to **kubernetes bengali docs** 🇧🇩
+i'm fiona, a computer science student at BRAC University. i question neural networks, build little things for humans, and occasionally give old printers new lives.
 
----
+currently exploring **trustworthy AI, computer vision, model calibration & research reproducibility.**
 
-**stack**
+<img src="./assets/ocean-current.svg" width="100%" alt="" />
 
-![Python](https://img.shields.io/badge/Python-e0f2fe?style=flat-square&logo=python&logoColor=0369a1)
-![JavaScript](https://img.shields.io/badge/JavaScript-bae6fd?style=flat-square&logo=javascript&logoColor=0369a1)
-![TypeScript](https://img.shields.io/badge/TypeScript-93c5fd?style=flat-square&logo=typescript&logoColor=0369a1)
-![React](https://img.shields.io/badge/React-e0f2fe?style=flat-square&logo=react&logoColor=0369a1)
-![Next.js](https://img.shields.io/badge/Next.js-bae6fd?style=flat-square&logo=nextdotjs&logoColor=0369a1)
-![Node.js](https://img.shields.io/badge/Node.js-93c5fd?style=flat-square&logo=nodedotjs&logoColor=0369a1)
-![MongoDB](https://img.shields.io/badge/MongoDB-e0f2fe?style=flat-square&logo=mongodb&logoColor=0369a1)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-bae6fd?style=flat-square&logo=scikitlearn&logoColor=0369a1)
-![Docker](https://img.shields.io/badge/Docker-93c5fd?style=flat-square&logo=docker&logoColor=0369a1)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-e0f2fe?style=flat-square&logo=kubernetes&logoColor=0369a1)
+### 🪼 beneath the surface — research
 
----
+- **Autism classification** · calibration & explanation stability · under review
+- **Alzheimer's MRI** · investigating data leakage · accepted, IEEE CSDE 2026
+- **[Rainfall prediction](https://ieeexplore.ieee.org/document/11376471)** · hybrid deep learning · IEEE Xplore
+- **Engine health diagnosis** · automotive sensor data · undergraduate thesis
 
-**projects**
+<img src="./assets/ocean-current.svg" width="100%" alt="" />
 
-🌊 [**TrailWhisper**](https://github.com/Noblesse013/TrailWhisper-) — full-stack MERN travel journaling platform · [live →](https://trail-whisper-one.vercel.app)
+### 🐚 treasures from the deep — five things i've built
 
-📊 [**Customer Category Classifier**](https://github.com/Noblesse013/CSE422-Customer_Category_Classifier) — ML & EDA · customer segmentation
+| project | what it does |
+|:---|:---|
+| [**TF-FaultNet**](https://github.com/Noblesse013/TF_FaultNet) | Teaches machines to listen for engine faults. |
+| [**Pet Segmentation**](https://github.com/Noblesse013/CSE428-Multi-Task-Pet-Segmentation-Breed-Classification) | One encoder, two tasks: segmentation and breed classification. |
+| [**HomePrint**](https://github.com/Noblesse013/homeprint) | Gives an old USB printer an email inbox. |
+| [**Sippy**](https://github.com/Noblesse013/sippy-vscode-pets) | A published VS Code extension that reminds developers to drink water. |
+| [**TrailWhisper**](https://github.com/Noblesse013/TrailWhisper-) | An AI-powered home for journeys and memories. [visit ↗](https://trail-whisper-one.vercel.app) |
 
-🤖 [**Autonomous ArUco Service Bot**](https://github.com/Reshad-Ul-Karim/Autonomous-ArUco-Marker-Based-Multi-Terrain-Equipment-Service-Bot) — collab · multi-terrain autonomous robot
+<img src="./assets/ocean-current.svg" width="100%" alt="" />
 
-🌐 [**K8s Bengali Docs**](https://github.com/kubernetes/website) — open source · kubernetes docs in bengali
+### 🌊 ocean currents — open source
 
+- [**Kubernetes**](https://github.com/kubernetes/website) · 8 accepted Bengali documentation PRs
+- [**SkillShield**](https://github.com/Noblesse013/skillshield) · Python compatibility, CI/CD & regression testing
+- [**Student archive**](https://github.com/Noblesse013/CSE331-Automata-and-Computability) · sharing computer science learning resources
 
----
+### 🩵 my workbench
 
-**research**
+`Python` `PyTorch` `Scikit-learn` `Jupyter` `C` `JavaScript` `TypeScript` `React` `Next.js` `Node.js` `MongoDB` `Docker` `Kubernetes` `Git`
 
-💙 [Hybrid Deep Learning Framework for Rainfall Prediction](https://ieeexplore.ieee.org/document/11376471) — *Wavelet-ARIMA, CEEMDANLSTM & CNN-BiLSTM · IEEE 2025*
+<img src="./assets/ocean-current.svg" width="100%" alt="" />
 
----
+<div align="center">
 
-<div align="center"><sub>made with 💙 by mehreen</sub></div>
+*some things are research. some things are useful.*  
+*some things exist simply because i wanted to make them.*
 
----
+<br/>
+
+<sub>𓇼 &nbsp; still drifting, still discovering &nbsp; 𓇼</sub>
+
+</div>
